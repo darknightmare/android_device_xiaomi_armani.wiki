@@ -7,7 +7,7 @@
 > * ParanoidAndroid 4.6 BETA 3 (Look official changelog)
 > * Fixed USB issues (MTP & Charge)
 > * Fixed some apps FC's
-> * Removed Blacklist from Phone app
+> * Removed Blacklist from Phone app (Due not implemented in AOSPA)
 > * Changes in torch
 > * Enable Unmount SD card option
 > * Ramdisk cleanup
