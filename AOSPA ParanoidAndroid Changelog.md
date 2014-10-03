@@ -1,9 +1,10 @@
 [4.4.4] AOSPA - ParanoidAndroid 4+ Changelog
 
-**R1:**
+**R1 - [28/09/14]:**
 > * First Public Release
 
-**R2:**
+**R2 - [02/10/14]:**
+> * ParanoidAndroid 4.6 BETA 3 (Look official changelog)
 > * Fixed USB issues (MTP & Charge)
 > * Fixed some apps FC's
 > * Removed Blacklist from Phone app
