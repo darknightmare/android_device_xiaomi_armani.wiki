@@ -17,5 +17,5 @@
 > * Fixed Battery icon on notification bar
 > * Fixed Notifications and Battery LED
 > * Fixed FC's after applying a theme from Theme Engine
-> * New display and media (Thanks Kra1o5 & fefifofum)
-> * Some device tree changes
+> * New display and media (Thanks Kra1o5)
+> * Some device tree changes (Thanks Kra1o5 & fefifofum)
