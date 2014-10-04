@@ -15,7 +15,7 @@
 
 **R3 - [04/10/14]:**
 > * Fixed Battery icon on notification bar
-> * Fixed Notifications and Battery LED
-> * Fixed FC's after applying a theme from Theme Engine
+> * Fixed Notifications & Battery LED
+> * Fixed FC's on reboot after applying a theme from Theme Engine
 > * New display and media (Thanks Kra1o5)
 > * Some device tree changes (Thanks Kra1o5 & fefifofum)
