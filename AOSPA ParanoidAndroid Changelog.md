@@ -12,3 +12,10 @@
 > * Enable Unmount SD card option
 > * Ramdisk cleanup
 > * More I can't remember...
+
+**R3 - [04/10/14]:**
+> * Fixed Battery icon on notification bar
+> * Fixed Notifications and Battery LED
+> * Fixed FC's after applying a theme from Theme Engine
+> * New display and media (Thanks Kra1o5 & fefifofum)
+> * Some device tree changes
