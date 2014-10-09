@@ -22,3 +22,11 @@
 
 **R4 - [06/10/14]:**
 > * Fixed Audio
+
+**R5 - [09/10/14]:**
+> * ParanoidAndroid 4.6 BETA 4 (Look official changelog)
+> * Fixed WiFi
+> * Fixed low incall volume (https://github.com/AOSPA-legacy/android_packages_services_Telephony/commit/5ac91d2db0bed7963ce014445244ed2720ee5dbf)
+> * New display and media (Thanks Kra1o5)
+> * Enable proximity check on screen wake(Thanks fefifofum)
+> * More changes and features...
