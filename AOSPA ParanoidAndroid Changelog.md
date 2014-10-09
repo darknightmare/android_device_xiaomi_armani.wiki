@@ -28,5 +28,7 @@
 > * Fixed WiFi
 > * Fixed low incall volume (https://github.com/AOSPA-legacy/android_packages_services_Telephony/commit/5ac91d2db0bed7963ce014445244ed2720ee5dbf)
 > * New display and media (Thanks Kra1o5)
-> * Enable proximity check on screen wake (Thanks fefifofum)
+> * New GPS (Thanks fefifofum)
+> * Update blobs
+> * Enable proximity check on screen wake
 > * More changes and features...
