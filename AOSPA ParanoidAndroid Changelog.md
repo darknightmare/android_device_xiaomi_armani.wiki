@@ -14,9 +14,9 @@
 > * More I can't remember...
 
 **R3 - [04/10/14]:**
-> * Fixed Battery icon on notification bar
+> * Fixed Battery icon on notification bar (https://github.com/AOSPA-legacy/android_frameworks_base/commit/b4dd7825698ea6a773e88e0ddbe5ff9e896e5bd3)
+> * Fixed FC's on reboot after applying a theme from Theme Engine (https://github.com/AOSPA-legacy/android_frameworks_base/commit/731b66731322f8d8dc8dd7beb2c1132d940cb624)
 > * Fixed Notifications & Battery LED
-> * Fixed FC's on reboot after applying a theme from Theme Engine
 > * New display and media (Thanks Kra1o5)
 > * Some device tree changes (Thanks Kra1o5 & fefifofum)
 
