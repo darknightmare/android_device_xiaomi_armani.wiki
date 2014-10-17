@@ -37,4 +37,5 @@
 * PA 4.6 BETA 5 ([Official post](http://blog.paranoidandroid.co))
 * Fix low in-call volume at least
 * Device tree reorganized
+* Update audio
 * Update blobs
