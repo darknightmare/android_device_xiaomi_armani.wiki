@@ -32,3 +32,9 @@
 * Update blobs
 * Enable the proximity check on screen wakeup
 * Do additional misc changes all around
+
+## R6 - 17 Oct 2014
+* PA 4.6 BETA 5 ([Official post](http://blog.paranoidandroid.co))
+* Fix low in-call volume at least
+* Device tree reorganized
+* Update blobs
