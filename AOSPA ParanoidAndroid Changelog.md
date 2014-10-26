@@ -43,6 +43,7 @@
 ## R7 - 26 Oct 2014
 * Added DSB (Dynamic System Bars)
 * Enable mpdecision and ondemand with CPU freqs by default
+* Update SELinux (thanks to Kra1o5 & fefifofum)
 * Audio effect fixes
 * Proximity sensor fixes
 * Updated many Spanish translations in Settings
