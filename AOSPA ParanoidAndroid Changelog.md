@@ -39,3 +39,12 @@
 * Device tree reorganized
 * Update audio
 * Update blobs
+
+## R7 - 26 Oct 2014
+* Added DSB (Dynamic System Bars)
+* Enable mpdecision and ondemand with CPU freqs by default
+* Audio effect fixes
+* Proximity sensor fixes
+* Updated many Spanish translations in Settings
+* Reorganize and cleanup code
+* Improve signal stability
