@@ -1,6 +1,10 @@
 # AOSPA 4+ Changelog [4.4.4]
 
 ## R8 - 03 Nov 2014
+* PA 4.6 BETA 6 ([Official post](http://blog.paranoidandroid.co))
+* Several multi-sim related fixes
+
+## R8 - 03 Nov 2014
 * Added Card Stack Recents (Android L Style Recents)
 * Added OTA support
 * Reorganize & Cleanup code
