@@ -1,5 +1,21 @@
 # AOSPA 4+ Changelog [4.4.4]
 
+## R9 - 15 Nov 2014
+* Added CM Apollo
+* Added UMS (USB Mass Storage) support
+* Hide no-sim icon in the statusbar when there's only one sim inserted
+* Several SystemUI's FC fixes
+* DSB statusbar icons coloring fixed for msim devices
+* Several multi-sim related fixes
+* Changes in autobrightness values
+* Fix sensors on first start
+* Update blobs
+* Lots of audio changes & improvements (Apollo + DSP Manager)
+* Cleanup code
+* Update audio blobs and adjust gain
+* Disable proximity sensor check on wake up
+* Other minor changes
+
 ## R8 - 03 Nov 2014
 * PA 4.6 BETA 6 ([Official post](http://blog.paranoidandroid.co))
 * Several multi-sim related fixes
