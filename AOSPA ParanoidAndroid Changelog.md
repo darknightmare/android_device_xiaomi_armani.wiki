@@ -1,6 +1,6 @@
 # AOSPA 4+ Changelog [4.4.4]
 
-## R9 - 15 Nov 2014
+## R9 - 16 Nov 2014
 * Added CM Apollo
 * Added UMS (USB Mass Storage) support
 * Hide no-sim icon in the statusbar when there's only one sim inserted
