@@ -1,5 +1,29 @@
 # AOSPA 4+ Changelog [4.4.4]
 
+## R10 - 03 Feb 2015
+* All CM11 by armani-dev changes since R13 build:
+ -Lots of kernel updates
+ -Use caf-new variants for display and media
+ -New adreno blobs
+ -Disable zRAM
+ -Fix bug in interactive governor
+ -Add vibrator intensity settings
+ -Enable interactive and conservative governors
+ -Enable zRAM
+ -Disable some modules
+ -Fixes in persist filesystem
+ -Fixes in power profile
+ -Touchscreen suspend fixed
+ -Build kernel from source
+ -Add ANT+ support (untested)
+ -Fixes in power profile
+ -Set mac address properly
+ -Fix call recording files
+ -Lower earpiece volume during calls
+ -Fix capacitative menu button in CM File Manager
+ -Enable call recording globally (recorded file is still broken)
+ -Changes in audio files
+
 ## R9 - 16 Nov 2014
 * Added CM Apollo
 * Added UMS (USB Mass Storage) support
