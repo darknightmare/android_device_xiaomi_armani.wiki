@@ -2,27 +2,27 @@
 
 ## R10 - 03 Feb 2015
 * All CM11 by armani-dev changes since R13 build:
- -Lots of kernel updates
- -Use caf-new variants for display and media
- -New adreno blobs
- -Disable zRAM
- -Fix bug in interactive governor
- -Add vibrator intensity settings
- -Enable interactive and conservative governors
- -Enable zRAM
- -Disable some modules
- -Fixes in persist filesystem
- -Fixes in power profile
- -Touchscreen suspend fixed
- -Build kernel from source
- -Add ANT+ support (untested)
- -Fixes in power profile
- -Set mac address properly
- -Fix call recording files
- -Lower earpiece volume during calls
- -Fix capacitative menu button in CM File Manager
- -Enable call recording globally (recorded file is still broken)
- -Changes in audio files
+1.  -Lots of kernel updates
+1.  -Use caf-new variants for display and media
+1.  -New adreno blobs
+1.  -Disable zRAM
+1.  -Fix bug in interactive governor
+1.  -Add vibrator intensity settings
+1.  -Enable interactive and conservative governors
+1.  -Enable zRAM
+1.  -Disable some modules
+1.  -Fixes in persist filesystem
+1.  -Fixes in power profile
+1.  -Touchscreen suspend fixed
+1.  -Build kernel from source
+1.  -Add ANT+ support (untested)
+1.  -Fixes in power profile
+1.  -Set mac address properly
+1.  -Fix call recording files
+1.  -Lower earpiece volume during calls
+1.  -Fix capacitative menu button in CM File Manager
+1.  -Enable call recording globally (recorded file is still broken)
+1.  -Changes in audio files
 
 ## R9 - 16 Nov 2014
 * Added CM Apollo
