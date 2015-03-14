@@ -1,5 +1,34 @@
 # AOSPA 4+ Changelog [4.4.4]
 
+## R11 - 13 Mar 2015
+* All CM11 by armani-dev changes since R18 build:
+1.  -Use last armani-dev cm-11.0 kernel
+1.  -Added variants for WCDMA and CDMA
+1.  -Default camera configuration like in stock rom
+1.  -Added option for direct call from contacts app
+1.  -Added option to disable proximity sensor during calls
+1.  -Fix issues related to usb charge
+1.  -Other minor updates
+1.  -Adjust speaker gain
+1.  -Updates in GPS and network location
+1.  -Generic headphones buttons are working again
+1.  -Increased speaker gain
+1.  -Adjustments in power profile
+1.  -Fastcharge enabled (not sure it works)
+1.  -Other changes and updates (audio, flashlight, last_kmsg, ...)
+1.  -Piston headphones buttons are now working
+1.  -Update configuration files (wifi, media codecs & profiles, system props)
+1.  -Fix reverse audio channel in video recording
+1.  -Buttons backlight settings removed
+1.  -Other minor fixes
+1.  -Fixed battery drain
+1.  -Small changes in media codecs
+1.  -Changed caf-new variants for display and media
+1.  -Added color calibration control
+1.  -Video playback issue fixed
+1.  -Wifi display fixed
+1.  -Updated blobs
+
 ## R10 - 03 Feb 2015
 * All CM11 by armani-dev changes since R13 build:
 1.  -Lots of kernel updates
